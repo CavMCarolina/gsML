@@ -1,4 +1,4 @@
-# 💼 Classificação de Renda — Adult Dataset
+# Classificação de Renda — Adult Dataset
 
 ## 👥 Integrantes:
 - Carolina Cavalli Machado, 552925;
